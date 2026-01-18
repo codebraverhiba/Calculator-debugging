@@ -1,0 +1,19 @@
+.HTML:
+1-the link for the style.css is written incorrectly the style has an extra s at the end(styles.css)
+2-the link for the script.js should be in the body not after
+3-the input tag should have a readonly 
+4-the function calculate is missing the parantheses
+
+.CSS:
+1-in the Keys the grid-tempelate-column should be repeated 4 times not 5
+2-font size for the button should be 3rem not 3rm since 3rm is wrong
+3-the text-align for the display should be centered not to the right
+
+.Java Script:
+1-the variable result has the id for it written incorrectlt as its missing an s at the end (results)
+2-the function appendtodisplay has an incorrect code and the right code is display.value+=x
+3-and in the append to display func the input should be replaced with x
+4-the function cleartodisplay has the values switched since the display.value should be equal to an empty string
+5- and the result.innerHTML should be equal to zero
+6-the function deletedisplay should have the length sunbtracted by 1(length-1)
+7-in the function calculate the display.value is written incorrectly (display.val)
